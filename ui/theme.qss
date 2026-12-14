@@ -1,0 +1,57 @@
+QWidget#shell { background: #eaf0ed; }
+QLabel, QPushButton, QComboBox, QSpinBox, QLineEdit { font-size: 14px; color: #23332e; }
+QFrame#sidebar { background: #17362f; }
+QLabel#brand { font-size: 24px; font-weight: bold; color: #f0f8f2; padding: 0 7px; }
+QLabel#currentUser { color: #b7d0c4; padding: 0 8px; }
+QLabel#pageTitle { font-size: 30px; font-weight: bold; color: #183831; }
+QLabel#sectionTitle { font-size: 17px; font-weight: bold; color: #233a32; }
+QLabel#muted, QLabel#goal, QLabel#status { color: #415b50; }
+QLabel#status { padding: 5px 0; }
+QLabel#moves, QLabel#minimum, QLabel#secretCount {
+    padding: 4px 9px; border-radius: 6px; background: #e3efe9; color: #1b5445;
+    font-weight: bold; min-width: 12px;
+}
+QFrame#panel { background: #ffffff; border: 1px solid #d5e0db; border-radius: 14px; }
+QLineEdit {
+    background: #f5f8f6; border: 1px solid #aebfb7; border-radius: 6px; padding: 8px;
+}
+QTableWidget {
+    font-size: 14px; background: #ffffff; alternate-background-color: #f2f7f4;
+    color: #23332e; selection-background-color: #376457; selection-color: white;
+    border: 1px solid #d5e0db; gridline-color: #dce5df;
+}
+QHeaderView::section {
+    background: #e3efe9; color: #274c3e; padding: 5px;
+    border: 0; border-right: 1px solid #d5e0db; font-weight: bold;
+}
+QComboBox, QSpinBox { min-height: 30px; background: #f5f8f6; }
+QComboBox QAbstractItemView {
+    background: #ffffff; color: #23332e;
+    selection-background-color: #376457; selection-color: #ffffff;
+}
+QComboBox:disabled, QSpinBox:disabled { background: #e3eae6; color: #54675d; }
+QPushButton {
+    background: #ffffff; color: #274c3e; border: 1px solid #aebfb7; border-radius: 8px;
+    padding: 9px 13px; font-weight: bold;
+}
+QPushButton:hover { background: #e2efe8; }
+QPushButton:disabled { background: #e3eae6; color: #63776c; }
+QPushButton#start:enabled, QPushButton#submitAuth:enabled, QPushButton#confirmRecord:enabled {
+    color: #ffffff; background: #236657; border-color: #236657;
+}
+QPushButton#start:enabled:hover, QPushButton#submitAuth:enabled:hover, QPushButton#confirmRecord:enabled:hover {
+    background: #194f42;
+}
+QPushButton[nav="true"] {
+    text-align: left; background: transparent; color: #e1eee7; border: 1px solid transparent;
+    padding: 10px 9px; font-weight: normal;
+}
+QPushButton[nav="true"]:checked { background: #376457; color: white; }
+QPushButton[nav="true"]:hover { background: #295046; }
+QPushButton:focus { border-color: #588f7b; }
+
+QDialog { background: #f5f8f6; }
+QScrollArea#rulesScroll, QWidget#rulesContent { background: #eaf0ed; }
+QLabel#dialogTitle { font-size: 19px; font-weight: bold; color: #183831; }
+QLabel#dialogError { color: #8d2925; }
+QLineEdit:focus { border-color: #38766b; }

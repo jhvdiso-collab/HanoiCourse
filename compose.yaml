@@ -1,0 +1,32 @@
+name: hanoi-towers
+
+services:
+  hanoi:
+    image: hanoi-towers:local
+    build: .
+    init: true
+    network_mode: none
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      DISPLAY: "${DISPLAY:?Укажите DISPLAY локальной графической сессии}"
+      XAUTHORITY: /run/hanoi.Xauthority
+    volumes:
+      - hanoi-data:/data
+      - type: bind
+        source: /tmp/.X11-unix
+        target: /tmp/.X11-unix
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: "${HANOI_XAUTHORITY:?Подготовьте файл Xauthority по инструкции README}"
+        target: /run/hanoi.Xauthority
+        read_only: true
+        bind:
+          create_host_path: false
+
+volumes:
+  hanoi-data:
