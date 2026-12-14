@@ -1,0 +1,17 @@
+*
+!CMakeLists.txt
+!*.cpp
+!*.h
+!ui/
+ui/*
+!ui/*.cpp
+!ui/*.h
+!ui/*.qrc
+!ui/*.qss
+
+**/users.bin
+**/games.bin
+**/report.bin
+**/.hanoi.lock
+**/.Xauthority*
+**/*.xauth
