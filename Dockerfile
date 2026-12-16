@@ -6,7 +6,8 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /src
-COPY . ./
+COPY CMakeLists.txt ./
+COPY src/ src/
 RUN cmake -S . -B /build -DCMAKE_BUILD_TYPE=Release \
         -DHANOI_BUILD_GUI=ON \
     && cmake --build /build --parallel 2
