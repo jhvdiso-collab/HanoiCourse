@@ -1,7 +1,5 @@
 *
 !CMakeLists.txt
-!*.cpp
-!*.h
 !ui/
 ui/*
 !ui/*.cpp
@@ -13,6 +11,7 @@ src/*
 !src/core/
 !src/auth/
 !src/storage/
+!src/cli/
 src/*/*
 !src/*/*.cpp
 !src/*/*.h

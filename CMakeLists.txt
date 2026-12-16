@@ -10,13 +10,12 @@ find_package(PkgConfig REQUIRED)
 pkg_check_modules(SODIUM REQUIRED IMPORTED_TARGET libsodium)
 add_library(hanoi_core STATIC src/core/hanoi.cpp src/core/solver.cpp src/auth/auth.cpp src/storage/storage.cpp)
 target_include_directories(hanoi_core PUBLIC
-    ${CMAKE_CURRENT_SOURCE_DIR}
     ${CMAKE_CURRENT_SOURCE_DIR}/src/core
     ${CMAKE_CURRENT_SOURCE_DIR}/src/auth
     ${CMAKE_CURRENT_SOURCE_DIR}/src/storage)
 target_link_libraries(hanoi_core PRIVATE PkgConfig::SODIUM)
 
-add_executable(hanoi main.cpp console.cpp)
+add_executable(hanoi src/cli/main.cpp src/cli/console.cpp)
 target_link_libraries(hanoi PRIVATE hanoi_core PkgConfig::SODIUM)
 
 option(HANOI_BUILD_GUI "Собрать графическое приложение" OFF)
