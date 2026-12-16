@@ -12,6 +12,7 @@ ui/*
 src/*
 !src/core/
 !src/auth/
+!src/storage/
 src/*/*
 !src/*/*.cpp
 !src/*/*.h
