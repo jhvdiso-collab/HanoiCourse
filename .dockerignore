@@ -8,6 +8,14 @@ ui/*
 !ui/*.h
 !ui/*.qrc
 !ui/*.qss
+!src/
+src/*
+!src/core/
+src/*/*
+!src/*/*.cpp
+!src/*/*.h
+!src/*/*.qrc
+!src/*/*.qss
 
 **/users.bin
 **/games.bin
